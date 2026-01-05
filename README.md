@@ -24,7 +24,7 @@ Your color is now saved to your **clipboard** in HEX format (`#RRGGBB`). Simply 
 
 ---
 
-## ☕ Donate
+## Donate
 
 Pickle is a passion project. If you find it useful, consider supporting its development!
 
