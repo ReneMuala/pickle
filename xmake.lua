@@ -1,7 +1,7 @@
 
 add_rules("mode.debug", "mode.release", "plugin.compile_commands.autoupdate")
 add_requires("raylib", "fmt", "opencv")
-set_version("1.0.0")
+set_version("1.0.1")
 
 target("pickle")
     set_kind("binary")

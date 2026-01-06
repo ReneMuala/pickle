@@ -83,7 +83,7 @@ int main(int argc, char **argv) {
     }
     if (getter.sould_copy) {
       std::string color_str =
-          fmt::format("#{:X}{:X}{:X}", getter.red, getter.green, getter.blue);
+          fmt::format("#{:02X}{:02X}{:02X}", getter.red, getter.green, getter.blue);
       set_clipboard(color_str);
     //   if (not getter.shift_pressed)
         break;
